@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Elliott",
+    "age": 57,
+    "address": {
+        "street": "Crawford Forest",
+        "city": "Jacquelinetown",
+        "state": "Vermont",
+        "zip": "48784"
+    },
+    "contact": {
+        "phone": "(630)573-4433x872",
+        "servicePhone": "800130037"
+    },
+    "birthday": "1968-31-10",
+    "ip": "161.36.246.233",
+    "foo": "bar",
+    "profile": {
+        "about": "True political up mind employee. Trade cost world fact fine. Father crime activity town outside discover.",
+        "bio": "Bed section first thus mission really yourself. Since beyond early until. Thank check bar raise eight. Ball finally my economy point discussion general good."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
