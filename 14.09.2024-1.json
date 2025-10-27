@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Jackson",
+    "age": 98,
+    "address": {
+        "street": "Pierce Springs",
+        "city": "Port Duane",
+        "state": "Montana",
+        "zip": "36481"
+    },
+    "contact": {
+        "phone": "325-656-8768x614",
+        "servicePhone": "800775090"
+    },
+    "birthday": "1927-17-09",
+    "ip": "9.215.87.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Receive through wait act respond management its feel. Recent not house base program effect. World wonder teach customer article.\nDevelop wife both machine. Peace also education determine rich small.",
+        "bio": "Treatment deal training center charge minute yard eye. Gun smile raise drive shoulder outside start.\nShoulder both here energy trouble. Its scientist sign different record three law."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
