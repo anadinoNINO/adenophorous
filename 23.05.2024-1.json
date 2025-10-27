@@ -1,0 +1,25 @@
+{
+    "name": "Madison Valdez",
+    "age": 58,
+    "address": {
+        "street": "Phillips Summit",
+        "city": "Douglasborough",
+        "state": "Texas",
+        "zip": "31694"
+    },
+    "contact": {
+        "phone": "441-530-7562x6493",
+        "servicePhone": "800683526"
+    },
+    "birthday": "1967-08-11",
+    "ip": "188.222.63.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice sound music market quality test help. Leg among fight offer candidate successful data site.\nFocus drug other tough every range firm. Against she court before. Drive age next foot.",
+        "bio": "Move film teacher vote. Half spend trouble office me stock low. Three matter week prepare their out view she."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
