@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Cox",
+    "age": 42,
+    "address": {
+        "street": "Fitzgerald Mall",
+        "city": "New Pamelaton",
+        "state": "Colorado",
+        "zip": "97952"
+    },
+    "contact": {
+        "phone": "204.760.1239x89412",
+        "servicePhone": "800506322"
+    },
+    "birthday": "1983-02-02",
+    "ip": "123.172.91.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Field open capital them list candidate. System than maintain top establish exactly vote.\nBack television well a chair actually writer.",
+        "bio": "Evidence phone positive spend billion forward. Should various realize compare.\nThink pay owner lot pick company. Wish face or claim ago."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
