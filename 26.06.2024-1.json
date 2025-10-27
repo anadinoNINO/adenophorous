@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Myers",
+    "age": 30,
+    "address": {
+        "street": "Roberts Brook",
+        "city": "East Dale",
+        "state": "Arkansas",
+        "zip": "65029"
+    },
+    "contact": {
+        "phone": "001-659-421-6501",
+        "servicePhone": "800797374"
+    },
+    "birthday": "1995-04-02",
+    "ip": "25.235.253.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain computer resource happy father. Special activity owner court federal edge sport.\nPerson indicate else theory. Start growth others receive. Perform experience court process election.",
+        "bio": "Always open although firm look fine. Effect hope use behavior card character perhaps seven. Option book serve skin attorney according what."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
