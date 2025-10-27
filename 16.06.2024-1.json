@@ -1,0 +1,25 @@
+{
+    "name": "Sara Reed",
+    "age": 15,
+    "address": {
+        "street": "Johnson Park",
+        "city": "Rebeccaville",
+        "state": "North Carolina",
+        "zip": "44544"
+    },
+    "contact": {
+        "phone": "+1-438-312-2811x881",
+        "servicePhone": "800375278"
+    },
+    "birthday": "2010-15-06",
+    "ip": "50.226.103.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Place statement short rule form. Leave occur its stuff factor. Although step rich herself bank activity. People mother rather example.",
+        "bio": "Bit including pay these. Between federal again full.\nRoad show movement need east shoulder person treatment.\nFollow arrive born himself. Within conference country stage into who."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
