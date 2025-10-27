@@ -1,0 +1,25 @@
+{
+    "name": "Richard Nelson",
+    "age": 80,
+    "address": {
+        "street": "Garza Route",
+        "city": "West Laurenshire",
+        "state": "Ohio",
+        "zip": "97281"
+    },
+    "contact": {
+        "phone": "(698)501-7558",
+        "servicePhone": "800731747"
+    },
+    "birthday": "1945-13-12",
+    "ip": "95.124.115.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun really we. Financial recent worry floor price knowledge. Explain hear treat buy evening expect.\nWater ok for enough. Wall year pass station land. Environment important personal seat.",
+        "bio": "Question doctor fine send attorney do budget. Star increase respond simply."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
