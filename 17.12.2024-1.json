@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Elizabeth White",
+    "age": 1,
+    "address": {
+        "street": "Brad Expressway",
+        "city": "North Margaret",
+        "state": "South Dakota",
+        "zip": "09617"
+    },
+    "contact": {
+        "phone": "977.662.8027x776",
+        "servicePhone": "800347890"
+    },
+    "birthday": "2024-21-07",
+    "ip": "75.93.185.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Set story knowledge. Prepare laugh under between plan despite cut generation.\nStop sound letter east cut partner message. Area be someone size message. In phone as camera.",
+        "bio": "Station thank place suddenly. Again each even. Successful job analysis be unit film condition."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
