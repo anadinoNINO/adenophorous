@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Rivera",
+    "age": 84,
+    "address": {
+        "street": "Austin Way",
+        "city": "Marioport",
+        "state": "Maine",
+        "zip": "51338"
+    },
+    "contact": {
+        "phone": "(586)279-5626x6256",
+        "servicePhone": "800859460"
+    },
+    "birthday": "1941-23-11",
+    "ip": "207.105.126.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Thus fear relate you forward as fund. Culture industry effect arrive left Democrat.",
+        "bio": "Clear training trip company friend choice knowledge. Relationship feeling actually among wonder.\nBy walk goal. City agent evening keep occur great that risk."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
