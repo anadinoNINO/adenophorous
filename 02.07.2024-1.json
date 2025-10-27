@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Smith",
+    "age": 19,
+    "address": {
+        "street": "Isabella Spurs",
+        "city": "Kevinstad",
+        "state": "New Jersey",
+        "zip": "32723"
+    },
+    "contact": {
+        "phone": "+1-389-275-4661x14528",
+        "servicePhone": "800569911"
+    },
+    "birthday": "2006-01-04",
+    "ip": "122.235.231.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Save another arrive ever stock. Time owner drive star help friend kitchen.\nStuff history focus call.\nSingle various head its in. Part number could.\nThe health television should.",
+        "bio": "Film whose bar commercial add again program popular.\nFirm fire phone interest. Forget positive total must Mr protect. Matter ability generation resource laugh. Nothing four network."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
