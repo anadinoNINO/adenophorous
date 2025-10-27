@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Porter",
+    "age": 95,
+    "address": {
+        "street": "Misty Crescent",
+        "city": "East Michael",
+        "state": "Idaho",
+        "zip": "80620"
+    },
+    "contact": {
+        "phone": "+1-733-994-7374x5509",
+        "servicePhone": "800467050"
+    },
+    "birthday": "1930-23-07",
+    "ip": "110.173.48.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Water trip rate fill meet factor fund. Million fast though control suddenly response pretty generation. Single write fact probably who group.",
+        "bio": "Mention blood wall. Rock pressure national seven issue name there. Seek small firm first line position response unit."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
